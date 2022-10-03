@@ -15,6 +15,11 @@ The administrator needs to continuously monitor posts and comments on the discus
 ### 1. Account Registration and Management - User
 
 ### 2. Create and attend biking events - User
+* As a User, I want to be able to create public and private biking events and add details about the events such as date/time and location.
+* As a User, I want to be able to see all the events happening nearby me on within a certain radius on a feed and on a map.
+* As a User, I want to be able to flag events which I am going to attend.
+* As a User, I want to be able to see all events that I have been invited to and/or that I am planning to attend.
+* As a User, I want to be able to communicate about the event with the creator or with other participants in the comments section of the event page.
 
 ### 3. Socialize with friends - User
 
