@@ -10,6 +10,7 @@
   * As a User, I want to be able to reset my account via email if I forget my password or username.
   * As a User, I want to be able to create, edit, and update my account profile.
 
+
 2. Create and attend biking events
 
 3. Socialize with friends
