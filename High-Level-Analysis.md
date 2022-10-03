@@ -12,23 +12,23 @@ The administrator needs to continuously monitor posts and comments on the discus
  
 ## Epics
 
-### 1. Account Registration and Management
+### 1. Account Registration and Management - User
   * As a User, I want to be able to create an account by providing an email address, username and password.
   * As a User, I want to be able to log into my account using my username and password.
   * As a User, I want to be able to reset my account via email if I forget my password or username.
   * As a User, I want to be able to create, edit, and update my account profile.
 
 
-### 2. Create and attend biking events
+### 2. Create and attend biking events - User
 
-### 3. Socialize with friends
+### 3. Socialize with friends - User
 
-### 4. Log and review workout activity
+### 4. Log and review workout activity - User
 
-### 5. Use discussion forum
+### 5. Use discussion forum - User
 
-### 6. Access data on NYC bike lanes, bike parking, Citi Bike stations, and vehicle collisions
+### 6. Access data on NYC bike lanes, bike parking, Citi Bike stations, and vehicle collisions - User
 
-### 7. Moderate Posts
+### 7. Moderate Posts - Administrator
 
-### 8. User Management
+### 8. User Management - Administrator
