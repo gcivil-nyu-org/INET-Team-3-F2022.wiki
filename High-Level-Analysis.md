@@ -2,7 +2,14 @@
 
 ![SE Context Diagram](https://user-images.githubusercontent.com/91228559/193473640-62410361-f62b-4dfc-850e-65bd9107fd6c.jpg)
 
+## User personas
 
+**User**
+ In our program, users are people who are either novice or experienced bikers and are interested in organizing or attending biking events in NYC. Users can register on our application and manage their personal information. Users can make new connections and can discuss with those connections about different events. Users can also log their workout activity and share it with their friends. Users can also view information related to bike lanes, bike parking and vehicle collisions in NYC.
+
+**Administrator**
+The administrator needs to continuously monitor posts and comments on the discussion forum and should take appropriate action against posts that are either reported by other users or are inappropriate for our application.
+ 
 ## Epics
 
 **1. Account Registration and Management**
