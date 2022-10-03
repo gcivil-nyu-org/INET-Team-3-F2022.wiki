@@ -4,7 +4,7 @@
 
 ## User personas
 
-###User
+### User
 In our program, users are people who are either novice or experienced bikers and are interested in organizing or attending biking events in NYC. Users can register on our application and manage their personal information. Users can make new connections and can discuss with those connections about different events. Users can also log their workout activity and share it with their friends. Users can also view information related to bike lanes, bike parking and vehicle collisions in NYC.
 
 **Administrator**
