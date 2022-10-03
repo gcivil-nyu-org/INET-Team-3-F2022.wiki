@@ -1,6 +1,6 @@
 ## High Level Context Diagram
 
-![SE Context Diagram (1)](https://user-images.githubusercontent.com/91228559/193670223-7151432e-a885-4b26-9cf3-4d4f2988cdcd.jpg)
+![SE Context Diagram (2)](https://user-images.githubusercontent.com/91228559/193682847-dc033a3a-97a5-422f-b943-bb0f4ff36fb7.jpg)
 
 ## User personas
 
