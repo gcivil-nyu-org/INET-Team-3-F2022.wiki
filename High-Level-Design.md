@@ -7,8 +7,7 @@
 ![Login](https://user-images.githubusercontent.com/77507423/195204813-f465375d-5e38-4819-87cc-76a91f8bd939.png)
 
 ## Create and/or update Events
-
-![view_search event](https://user-images.githubusercontent.com/91228559/194940383-f874b446-c656-4837-a8b0-cd01904a18dd.jpeg)
+![view_search event](https://user-images.githubusercontent.com/77507423/195215816-cd1896ae-661e-4c93-9b0b-323744b54370.png)
 
 ## View and search for Events
 
