@@ -6,6 +6,9 @@
 
 ![Login](https://user-images.githubusercontent.com/77507423/195204813-f465375d-5e38-4819-87cc-76a91f8bd939.png)
 
+## View geographic biking data
+![Geographic biking data](https://user-images.githubusercontent.com/77507423/195214153-e70a46ae-8e8b-4f3e-8d2b-0cd67af9a813.png)
+
 ## Create and/or update Events
 ![create events](https://user-images.githubusercontent.com/77507423/195216758-59a6e109-b2f3-4dbe-b2ab-0d083a0881e9.png)
 
@@ -18,9 +21,6 @@
 
 ## User Discussion Forum
 ![Discussion Forum Page UML Diagram](https://user-images.githubusercontent.com/77507423/195215182-00cc9f31-2812-42cd-94a9-abc921e94838.png)
-
-## View geographic biking data
-![Geographic biking data](https://user-images.githubusercontent.com/77507423/195214153-e70a46ae-8e8b-4f3e-8d2b-0cd67af9a813.png)
 
 ## Deployment Diagram
 
