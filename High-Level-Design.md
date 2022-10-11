@@ -23,8 +23,7 @@
 ![Copy of Personalized Profile Page UML Diagram](https://user-images.githubusercontent.com/91228559/194940839-f95b0568-2ab6-4854-9ce9-cd180def8951.jpeg)
 
 ## View geographic biking data
-
-![Geographic biking data](https://user-images.githubusercontent.com/91228559/194940936-158da85b-e9de-4429-84be-632dd231f9fd.jpeg)
+![Geographic biking data](https://user-images.githubusercontent.com/77507423/195214153-e70a46ae-8e8b-4f3e-8d2b-0cd67af9a813.png)
 
 ## Deployment Diagram
 
