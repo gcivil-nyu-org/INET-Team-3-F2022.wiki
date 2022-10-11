@@ -10,8 +10,7 @@
 ![view_search event](https://user-images.githubusercontent.com/77507423/195215816-cd1896ae-661e-4c93-9b0b-323744b54370.png)
 
 ## View and search for Events
-
-![search_view_bookmark events](https://user-images.githubusercontent.com/91228559/194940520-aaf4c320-9a6a-43af-9852-d0253740feb7.jpeg)
+![search_view_bookmark events](https://user-images.githubusercontent.com/77507423/195216299-17d4cbca-8861-4fbd-af72-1a9f4c811be6.png)
 
 ## Personalized Profile page
 
