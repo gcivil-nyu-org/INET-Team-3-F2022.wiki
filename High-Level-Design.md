@@ -2,6 +2,8 @@
 
 ![Registration UML Diagram](https://user-images.githubusercontent.com/91228559/194939779-6f940b04-9c5f-44a7-99af-71bc6d492f52.jpeg)
 
+![Registration UML Diagram](https://user-images.githubusercontent.com/85814772/195204359-e76dc97a-a099-4a95-be9b-3fa41a6ece70.jpeg)
+
 ## Login
 
 ![Login](https://user-images.githubusercontent.com/91228559/194940074-dc220c27-29e9-47ee-9f4e-3207c46ba19b.jpeg)
