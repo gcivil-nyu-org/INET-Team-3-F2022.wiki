@@ -25,6 +25,7 @@ The administrator needs to continuously monitor posts and comments on the discus
 * As a User, I want to be able to flag events which I am going to attend.
 * As a User, I want to be able to see all events that I have been invited to and/or that I am planning to attend.
 * As a User, I want to be able to communicate about the event with the creator or with other participants in the comments section of the event page.
+* As a User, I want to be able to report any public events that appear to be illegitimate, in that they lack critical information such as date/time location, and that the event creator refuses to update with critical information
 
 ### 3. Socialize with friends - User
 * As a User, I want to be able to add friends by username.
